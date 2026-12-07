@@ -1,0 +1,173 @@
+/* Basic page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f7f0e3;
+    color: #3e2b20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    background: #fffaf1;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(75, 48, 30, 0.12);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    color: #9a7658;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+h1 {
+    margin: 8px 0;
+    font-size: 42px;
+    color: #563923;
+}
+
+.subtitle {
+    color: #92765e;
+    margin: 0;
+}
+
+.task-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #d8c4aa;
+    border-radius: 9px;
+    font-size: 16px;
+    background: #fffdf9;
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 13px 20px;
+    background: #68472f;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4d3323;
+}
+
+.task-section {
+    margin-top: 32px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e6d8c5;
+    padding-bottom: 10px;
+}
+
+h2 {
+    margin: 0;
+    color: #563923;
+}
+
+#total {
+    color: #92765e;
+    font-size: 14px;
+}
+
+#list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+#list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: #f3e9d9;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    border-radius: 9px;
+    overflow-wrap: anywhere;
+}
+
+#list button {
+    background: #a66d52;
+    padding: 8px 12px;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+#list button:hover {
+    background: #814d37;
+}
+
+#empty {
+    text-align: center;
+    color: #92765e;
+    padding: 18px 0;
+}
+
+.message {
+    min-height: 22px;
+    text-align: center;
+    color: #68472f;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    color: #92765e;
+    border-top: 1px solid #e6d8c5;
+    padding-top: 18px;
+    margin-top: 20px;
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .input-row button {
+        width: 100%;
+    }
+}

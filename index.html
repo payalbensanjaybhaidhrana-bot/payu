@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Task List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>My Task List</h1>
+        </header>
+
+        <form id="form" class="task-form">
+            <label for="text">What do you need to do?</label>
+            <div class="input-row">
+                <input type="text" id="text" placeholder="Enter your task..." maxlength="200">
+                <button type="submit">+ Add Task</button>
+            </div>
+        </form>
+
+        <section class="task-section">
+            <div class="section-heading">
+                <h2>Your Tasks</h2>
+                <span id="total">0 tasks</span>
+            </div>
+            <ul id="list"></ul>
+            <p id="empty">No tasks yet. Add your first task!</p>
+        </section>
+
+        <p id="message" class="message" role="status"></p>
+        
+    </main>
+</body>
+</html>
